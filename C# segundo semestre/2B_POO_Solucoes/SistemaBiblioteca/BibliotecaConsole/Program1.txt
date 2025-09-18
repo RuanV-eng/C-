@@ -1,0 +1,45 @@
+﻿List<Livro> livros = new List<Livro>();
+
+
+Console.Clear();
+Console.WriteLine("Sistema de Biblioteca");
+/*
+//criar o objeto 'Livro'
+Livro livro1 = new Livro(67, "O senhor dos Aneis", "JRR  Tolkien", 1270, 50.78);
+// define os valores das propriedades para 'Livro1'
+livro1.codigo = 67;
+livro1.titulo = "Senhor dos aneis";
+livro1.autor = "JRR  Tolkien";
+livro1.paginas = 1270;
+livro1.preco = 50.78;
+
+//cria objeto do livro2
+Livro livro2 = new Livro(11, "Harry Potter", "Jk Rolling", 230, 65.50);
+
+livro2.codigo = 11;
+livro2.titulo = "Harry Potter"; 
+livro2.autor = "JK Rolling";
+livro2.paginas = 230;
+livro2.preco = 65.50;
+*/
+
+//imprime os Livros
+
+livros.Add(new Livro(67, "O senhor dos Aneis", "JRR  Tolkien", 1270, 50.78));
+livros.Add(new Livro(11, "Harry Potter", "Jk Rolling", 230, 65.50));
+livros.Add(new Livro(12, "Como viver para sempre", "Não sei", 150, 30.00));
+/*
+for (int i = 0; i < livros.Count; i++)
+{
+    livros[i].ImprimirLivro();
+    }
+
+    */
+    
+foreach (Livro item in livros)
+{
+    item.ImprimirLivro();
+}
+
+Console.ReadKey();
+

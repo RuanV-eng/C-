@@ -1,0 +1,14 @@
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\bin\Debug\net9.0\BibliotecaConsole.exe
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\bin\Debug\net9.0\BibliotecaConsole.deps.json
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\bin\Debug\net9.0\BibliotecaConsole.runtimeconfig.json
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\bin\Debug\net9.0\BibliotecaConsole.dll
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\bin\Debug\net9.0\BibliotecaConsole.pdb
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\obj\Debug\net9.0\BibliotecaConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\obj\Debug\net9.0\BibliotecaConsole.AssemblyInfoInputs.cache
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\obj\Debug\net9.0\BibliotecaConsole.AssemblyInfo.cs
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\obj\Debug\net9.0\BibliotecaConsole.csproj.CoreCompileInputs.cache
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\obj\Debug\net9.0\BibliotecaConsole.dll
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\obj\Debug\net9.0\refint\BibliotecaConsole.dll
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\obj\Debug\net9.0\BibliotecaConsole.pdb
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\obj\Debug\net9.0\BibliotecaConsole.genruntimeconfig.cache
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\SistemaBiblioteca\BibliotecaConsole\obj\Debug\net9.0\ref\BibliotecaConsole.dll

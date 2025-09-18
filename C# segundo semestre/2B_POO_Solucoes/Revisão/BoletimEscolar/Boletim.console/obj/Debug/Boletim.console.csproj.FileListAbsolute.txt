@@ -1,0 +1,8 @@
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\BoletimEscolar\Boletim.console\bin\Debug\Boletim.console.exe.config
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\BoletimEscolar\Boletim.console\bin\Debug\Boletim.console.exe
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\BoletimEscolar\Boletim.console\bin\Debug\Boletim.console.pdb
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\BoletimEscolar\Boletim.console\obj\Debug\Boletim.console.csproj.AssemblyReference.cache
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\BoletimEscolar\Boletim.console\obj\Debug\Boletim.console.csproj.CoreCompileInputs.cache
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\BoletimEscolar\Boletim.console\obj\Debug\Boletim.console.exe
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\BoletimEscolar\Boletim.console\obj\Debug\Boletim.console.pdb
+C:\Users\athos.diniz\Desktop\2B_POO_Solucoes\BoletimEscolar\Boletim.console\obj\Debug\Boletim.console.exe.config
